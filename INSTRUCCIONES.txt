@@ -1,0 +1,30 @@
+==================================================
+SISTEMA DE GESTIÓN DE TORNEOS 
+==================================================
+
+Este software permite la gestión integral de sedes, jugadores y fixtures.
+
+REQUISITOS PREVIOS:
+1. Tener instalado XAMPP (o un servidor MySQL).
+2. El servidor MySQL debe estar corriendo en el puerto 3307.
+
+INSTALACIÓN DE LA BASE DE DATOS:
+1. Abrir phpMyAdmin.
+2. Crear una base de datos nueva llamada: torneos_db
+3. Seleccionar la base de datos y clickear en la pestaña "Importar".
+4. Seleccionar el archivo "torneos_db.sql" adjunto en esta carpeta.
+5. Presionar "Continuar".
+
+EJECUCIÓN:
+- Una vez importada la base de datos, ejecutar "principal.exe".
+
+CREDENCIALES DE ACCESO (Prueba):
+- Usuario: organizador1
+- Clave: 1234
+- clave maestra para crear nuevo organizador : SGTD2026
+
+usuario jugador/invitado
+- Usuario: jugador1
+- Clave: 1234
+
+Desarrollado por: [JOSEFINA MALDONADO]
